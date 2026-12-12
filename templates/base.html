@@ -30,6 +30,8 @@
         <link rel="alternate" href="{{ url_for(request.endpoint, lang_code='ja', **request.view_args) }}" hreflang="ja" />
         <link rel="alternate" href="{{ url_for(request.endpoint, lang_code='pl', **request.view_args) }}" hreflang="x-default" />
         <!-- ========================================== -->
+{#        <link rel="icon" type="image/jpg" href="{{ url_for('static', filename='logo-stretched.jpg') }}" class="icon-image">#}
+{#        <link rel="shortcut icon" type="image/jpg" href="{{ url_for('static', filename='logo-stretched.jpg') }}" class="icon-image">#}
         <link rel="icon" type="image/jpg" href="{{ url_for('static', filename='logo.jpg') }}" class="icon-image">
         <link rel="shortcut icon" type="image/jpg" href="{{ url_for('static', filename='logo.jpg') }}" class="icon-image">
 
@@ -41,7 +43,7 @@
         <link rel="preload" href="https://fonts.googleapis.com/css2?family=Crimson+Text:ital,wght@0,400;0,600;0,700;1,400;1,600;1,700&family=Great+Vibes&display=swap" as="style" onload="this.onload=null;this.rel='stylesheet'">
         <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Crimson+Text:ital,wght@0,400;0,600;0,700;1,400;1,600;1,700&family=Great+Vibes&display=swap"></noscript>
         <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
-        <link rel="stylesheet" href="{{ url_for('static', filename='styles.css') }}?v=20260126">
+        <link rel="stylesheet" href="{{ url_for('static', filename='styles.min.css') }}?v=20260126">
         {% block extra_head %}{% endblock %}
         <link rel="stylesheet" href="https://unpkg.com/swiper/swiper-bundle.min.css" media="print" onload="this.media='all'">
         <link rel="stylesheet" href="https://unpkg.com/glightbox/dist/css/glightbox.min.css" media="print" onload="this.media='all'">

@@ -76,6 +76,12 @@ def optimize_all_media(folder="static"):
 
 
 
+def optimize_one_photo(folder="static"):
+    img = Image.open("../static/logo.jpg")
+    img.save("../static/logo.webp", "WEBP", quality=100)
+
+
 if __name__ == '__main__':
-    optimize_all_media("static")
+    optimize_one_photo("static")
+    # optimize_all_media("static")
 
