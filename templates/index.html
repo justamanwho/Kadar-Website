@@ -29,6 +29,16 @@
       </button>
     </div>
 
+    <div class="website-promo">
+        <p class="website-promo-intro">
+            {{ translations.promotion_offer_intro or "Dzwoniąc, podaj hasło:" }} <span class="website-promo-code">KADAR10</span>
+        </p>
+
+        <p class="website-promo-description">
+            {{ translations.promotion_offer_description or "Zyskasz 10% rabatu na przeprowadzkę!" }}
+        </p>
+    </div>
+
     <div class="indicators">
       <span class="dot active" onclick="showSlide(0)"></span>
       <span class="dot" onclick="showSlide(1)"></span>
@@ -208,26 +218,50 @@
 
 
 <section class="promotions-section" id="promotions">
-  <h2 class="section-title">{{ translations.promotions_title or "Promocje" }}</h2>
+    <h2 class="section-title">
+        {{ translations.promotions_title or "Promocje" }}
+    </h2>
 
-  <p class="promotion-title">
-    <span class="promotion-highlight">-10%</span> <strong>{{ translations.discount or "rabatu" }}</strong>
-  </p>
+    <div class="promotions-grid">
 
-  <p class="promotion-text">
-    {{ translations.loyalty_offer or "dla stałych klientów, na transport bagażowy z kierowcą – dajemy wizytówkę po pierwszej przeprowadzce" }}
-  </p>
+        <!-- Promocja dla stałych klientów -->
+        <div class="promotion-card">
+            <p class="promotion-title">
+                <span class="promotion-highlight">-10%</span>
+                <strong>{{ translations.discount or "rabatu" }}</strong>
+            </p>
 
-  <picture>
-    <source srcset="{{ url_for('static', filename='card.webp') }}" type="image/webp">
-    <img
-      src="{{ url_for('static', filename='card.jpg') }}"
-      alt="{{ translations.loyalty_card or 'Karta stałego klienta' }}"
-      class="promotion-image"
-      width="280"
-      height="186"
-      loading="lazy">
-  </picture>
+            <p class="promotion-text">
+                {{ translations.loyalty_offer or "dla stałych klientów na transport bagażowy z kierowcą. Kartę rabatową otrzymasz po pierwszej przeprowadzce." }}
+            </p>
+
+            <picture>
+                <source srcset="{{ url_for('static', filename='card.webp') }}" type="image/webp">
+                <img
+                    src="{{ url_for('static', filename='card.jpg') }}"
+                    alt="{{ translations.loyalty_card or 'Karta stałego klienta' }}"
+                    class="promotion-image"
+                    width="280"
+                    height="186"
+                    loading="lazy">
+            </picture>
+        </div>
+
+        <!-- Promocja dla klientów ze strony -->
+        <div class="promotion-card">
+            <p class="promotion-title">
+                <span class="promotion-highlight">-10%</span>
+                <strong>{{ translations.discount or "rabatu" }}</strong>
+            </p>
+
+            <p class="promotion-text">
+                {{ translations.website_promotion_offer or "dla klientów, którzy trafili do nas przez stronę internetową. Podczas rozmowy telefonicznej podaj hasło:" }}
+            </p>
+
+            <span class="website-promo-code-big">KADAR10</span>
+        </div>
+
+    </div>
 </section>
 
 

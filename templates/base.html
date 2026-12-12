@@ -6,7 +6,20 @@
         <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
         <title>{% block page_title %}Przeprowadzki Bielsko Biala - Kadar Przeprowadzki - Bielsko-Biała{% endblock %}</title>
         <meta name="description" content="{% block description %}Przeprowadzki Bielsko-Biała i cała Polska. Przeprowadzki. Darmowa wycena przeprowadzki Bielsko Biala. Bielsko-Biała{% endblock %}">
+        <meta property="og:site_name" content="Kadar Przeprowadzki">
+        {% if request.endpoint == 'main.index' %}
+        <script type="application/ld+json">
+        {
+            "@context": "https://schema.org",
+            "@type": "WebSite",
+            "name": "Kadar Przeprowadzki",
+            "alternateName": "Kadar",
+            "url": "https://kadarprzeprowadzki.pl/pl/"
+        }
+        </script>
+        {% endif %}
         <meta name="keywords" content="przeprowadzki, przeprowadzki Bielsko-Biała, Bielsko Biala, Kadar, bielsko-biala, firma przeprowadzkowa Bielsko-Biała, przeprowadzki mieszkań, przeprowadzki domów, transport mebli, pakowanie przeprowadzki, Kadar Przeprowadzki">
+
         <link rel="canonical" href="https://kadarprzeprowadzki.pl{{ request.path }}" />
         <!-- ========================================== -->
         <!-- HREFLANG TAGS FOR MULTILINGUAL SEO         -->
@@ -28,7 +41,7 @@
         <link rel="preload" href="https://fonts.googleapis.com/css2?family=Crimson+Text:ital,wght@0,400;0,600;0,700;1,400;1,600;1,700&family=Great+Vibes&display=swap" as="style" onload="this.onload=null;this.rel='stylesheet'">
         <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Crimson+Text:ital,wght@0,400;0,600;0,700;1,400;1,600;1,700&family=Great+Vibes&display=swap"></noscript>
         <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
-        <link rel="stylesheet" href="{{ url_for('static', filename='styles.min.css') }}?v=20260126">
+        <link rel="stylesheet" href="{{ url_for('static', filename='styles.css') }}?v=20260126">
         {% block extra_head %}{% endblock %}
         <link rel="stylesheet" href="https://unpkg.com/swiper/swiper-bundle.min.css" media="print" onload="this.media='all'">
         <link rel="stylesheet" href="https://unpkg.com/glightbox/dist/css/glightbox.min.css" media="print" onload="this.media='all'">
